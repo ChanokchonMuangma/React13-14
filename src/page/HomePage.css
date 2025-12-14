@@ -1,0 +1,76 @@
+.user-list-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+    background-color: #f4f4f9;
+    min-height: 100vh;
+}
+
+.user-list-container h1 {
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.card-Student {
+    
+    margin-top: 15px; 
+    margin-bottom: 15px;
+    border-radius: 12px; 
+    padding: 25px; 
+    width: 320px; 
+    color: #333; 
+    background-color: #ffffff; 
+    border: 1px solid #e0e0e0; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    text-align: left; 
+    transition: transform 0.2s ease-in-out; 
+}
+
+.card-Student:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12); 
+}
+
+.card-Student p {
+    margin: 8px 0;
+    line-height: 1.5;
+    font-size: 1em;
+}
+
+.card-Student p strong {
+    font-weight: 600; 
+    color: #007bff; 
+    min-width: 80px; 
+    display: inline-block;
+}
+
+.card-Student a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.card-Student a:hover {
+    text-decoration: underline;
+}
+
+.loading-message, .error-message, .no-data-message {
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-top: 50px;
+}
+
+.loading-message {
+    color: #007bff;
+    background-color: #eaf5ff;
+}
+
+.error-message {
+    color: #dc3545;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}

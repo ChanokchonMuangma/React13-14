@@ -1,0 +1,20 @@
+{/* <li>
+                <Link to="/about" className="nav-link">
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact" className="nav-link">
+                  Contact
+                </Link>
+              </li> */}
+
+{/* <p><strong>No.</strong> {user.id}</p>
+                        <p><strong>Name:</strong> {user.name}</p>
+                        <p><strong>Username:</strong> {user.username}</p>
+                        <p><strong>Phone:</strong> {user.phone}</p>
+                        <p><strong>Email:</strong> {user.email} </p>
+                        <p><strong>Website:</strong> <a href={`http://${user.website}`} target="_blank" rel="noopener noreferrer">{user.website}</a></p> */}
+
+{/* <Route path="/contact" element={<ContactPage/>}></Route>
+          // <Route path="/user/:id" element={<HomePage/>}></Route> */}
